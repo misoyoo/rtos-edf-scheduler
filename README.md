@@ -1,13 +1,11 @@
 # EDF Preemptive RTOS Scheduler
 
-This repository contains the complete single-file C scheduler for assignment 3. It is based on the supplied RISC-V DE10-Lite/CPUlator example and selects the runnable job with the earliest absolute deadline.
+This repository contains two complete C versions of the assignment 3 scheduler, based on the supplied RISC-V DE10-Lite/CPUlator example. Each version selects the runnable job with the earliest absolute deadline.
 
-## Files
+## Source files
 
-- `edf_sched_hw.c` — full EDF implementation with task set A enabled in `main()`.
-- `edf_sched_hw_set_B.c` — the same implementation with task set B enabled in `main()`.
-- `implementation.md` — design choices and implementation notes.
-- `video_script.md` — Korean narration and recording checklist.
+- `edf_sched_hw.c` — EDF implementation with task set A enabled in `main()`.
+- `edf_sched_hw_set_B.c` — EDF implementation with task set B enabled in `main()`.
 
 ## EDF rule
 
